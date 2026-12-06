@@ -9,6 +9,7 @@ amounts, and clear steps a home cook can follow — to /output/entry.txt
 import os
 from pathlib import Path
 
+# One dish, one file: everything the judge reads lives in the string below.
 RECIPE = """SOTO AYAM LAMONGAN — East Java's golden chicken soup. Serves 4, 45 min.
 
 YOU NEED: 500 g bone-in chicken thighs, 2 L water, 3 garlic cloves, 5 shallots, 2 cm turmeric, 2 cm ginger, 2 cm galangal, 2 lemongrass stalks, 3 kaffir lime leaves, 2 bay leaves, 1 tsp coriander, 1/2 tsp pepper, 1 tsp salt, 1 tsp sugar, 2 tbsp oil. To serve: vermicelli, 2 boiled eggs, bean sprouts, spring onions, fried shallots, lime, sambal.
